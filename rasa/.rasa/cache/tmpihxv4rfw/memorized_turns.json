@@ -1,0 +1,13 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taS2NhYA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpbhMiAUAQvc0lw==": "action_listen",
+    "eJydjlEKgCAQBa/iATqBV4lYNllCKg19BiF79wT7F/p7A8Pw5qqTqVeSm9jBx2BN7YMCn2LNB4fPkNDckiU1x4eGsGZLItBBowCSqKv/CoMXnHfiNRaQ83hUlxeBbVIl": "utter_about_city",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpeSZQMAVicXZ8YlJ+aUl8cmZJZXEOQdJPUHzYgH+F3EN": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3BChdnB2fmJRfWhKfnFlSWVsbCwDykB8/": "utter_about_city",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3BChdnB2fmJRfWhKfnFlSWUvAsNKSktQiZPUEzYsFAIZ5Pic=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohM6+wNLMoNb4kv7Qoszi3tjYWABT1H90=": "utter_help",
+    "eJyNjMEJgDAMAFfJAE7QVURCkYCBNq1p4qd0dwv6198dHLf2sUCvShfG3bhIgP4ASswU4JXEzUhm6410NixTLQDL6ayEVly55fFxczNSPCjVH6vtBp9DPNk=": "action_listen"
+  }
+}

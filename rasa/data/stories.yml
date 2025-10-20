@@ -1,0 +1,218 @@
+version: "3.1"
+stories:
+  # General stories
+  - story: greet and ask places
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_places
+      - action: utter_ask_places
+
+  - story: ask temples
+    steps:
+      - intent: ask_temples
+      - action: utter_ask_temples
+
+  - story: ask food
+    steps:
+      - intent: ask_food
+      - action: utter_ask_food
+
+  - story: goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # District-specific stories - ADD THE MISSING ONES
+  - story: ask chengalpattu
+    steps:
+      - intent: ask_chengalpattu
+      - action: utter_ask_chengalpattu
+
+  - story: ask karur
+    steps:
+      - intent: ask_karur
+      - action: utter_ask_karur
+
+  - story: ask namakkal
+    steps:
+      - intent: ask_namakkal
+      - action: utter_ask_namakkal
+
+  - story: ask tenkasi
+    steps:
+      - intent: ask_tenkasi
+      - action: utter_ask_tenkasi
+
+  # Your existing district stories (keep all these)
+  - story: ask chennai
+    steps:
+      - intent: ask_chennai
+      - action: utter_ask_chennai
+
+  - story: ask kanchipuram
+    steps:
+      - intent: ask_kanchipuram
+      - action: utter_ask_kanchipuram
+
+  - story: ask thiruvallur
+    steps:
+      - intent: ask_thiruvallur
+      - action: utter_ask_thiruvallur
+
+  - story: ask erode
+    steps:
+      - intent: ask_erode
+      - action: utter_ask_erode
+
+  - story: ask madurai
+    steps:
+      - intent: ask_madurai
+      - action: utter_ask_madurai
+
+  - story: ask thanjavur
+    steps:
+      - intent: ask_thanjavur
+      - action: utter_ask_thanjavur
+
+  - story: ask coimbatore
+    steps:
+      - intent: ask_coimbatore
+      - action: utter_ask_coimbatore
+
+  - story: ask salem
+    steps:
+      - intent: ask_salem
+      - action: utter_ask_salem
+
+  - story: ask dindigul
+    steps:
+      - intent: ask_dindigul
+      - action: utter_ask_dindigul
+
+  - story: ask tiruppur
+    steps:
+      - intent: ask_tiruppur
+      - action: utter_ask_tiruppur
+
+  - story: ask kanniyakumari
+    steps:
+      - intent: ask_kanniyakumari
+      - action: utter_ask_kanniyakumari
+
+  - story: ask krishnagiri
+    steps:
+      - intent: ask_krishnagiri
+      - action: utter_ask_krishnagiri
+
+  - story: ask tirunelveli
+    steps:
+      - intent: ask_tirunelveli
+      - action: utter_ask_tirunelveli
+
+  - story: ask vellore
+    steps:
+      - intent: ask_vellore
+      - action: utter_ask_vellore
+
+  - story: ask dharmapuri
+    steps:
+      - intent: ask_dharmapuri
+      - action: utter_ask_dharmapuri
+
+  - story: ask pudukkottai
+    steps:
+      - intent: ask_pudukkottai
+      - action: utter_ask_pudukkottai
+
+  - story: ask sivaganga
+    steps:
+      - intent: ask_sivaganga
+      - action: utter_ask_sivaganga
+
+  # Fix the spelling consistency - choose one:
+  - story: ask tirupathur
+    steps:
+      - intent: ask_tirupathur
+      - action: utter_ask_tirupathur
+
+  - story: ask kallakurichi
+    steps:
+      - intent: ask_kallakurichi
+      - action: utter_ask_kallakurichi
+
+  - story: ask ranipet
+    steps:
+      - intent: ask_ranipet
+      - action: utter_ask_ranipet
+
+  - story: ask mayiladuthurai
+    steps:
+      - intent: ask_mayiladuthurai
+      - action: utter_ask_mayiladuthurai
+
+  - story: ask thiruvarur
+    steps:
+      - intent: ask_thiruvarur
+      - action: utter_ask_thiruvarur
+
+  - story: ask viluppuram
+    steps:
+      - intent: ask_viluppuram
+      - action: utter_ask_viluppuram
+
+  - story: ask ramanathapuram
+    steps:
+      - intent: ask_ramanathapuram
+      - action: utter_ask_ramanathapuram
+
+  - story: ask theni
+    steps:
+      - intent: ask_theni
+      - action: utter_ask_theni
+
+  - story: ask virudhunagar
+    steps:
+      - intent: ask_virudhunagar
+      - action: utter_ask_virudhunagar
+
+  - story: ask thoothukudi
+    steps:
+      - intent: ask_thoothukudi
+      - action: utter_ask_thoothukudi
+
+  - story: ask tiruvannamalai
+    steps:
+      - intent: ask_tiruvannamalai
+      - action: utter_ask_tiruvannamalai
+
+  - story: ask trichy
+    steps:
+      - intent: ask_trichy
+      - action: utter_ask_trichy
+
+  - story: ask nagapattinam
+    steps:
+      - intent: ask_nagapattinam
+      - action: utter_ask_nagapattinam
+
+  - story: ask cuddalore
+    steps:
+      - intent: ask_cuddalore
+      - action: utter_ask_cuddalore
+
+  # Remove neyveli story since it's not a district
+  - story: ask nilgiris
+    steps:
+      - intent: ask_nilgiris
+      - action: utter_ask_nilgiris
+
+  - story: ask perambalur
+    steps:
+      - intent: ask_perambalur
+      - action: utter_ask_perambalur
+
+  - story: ask ariyalur
+    steps:
+      - intent: ask_ariyalur
+      - action: utter_ask_ariyalur

@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Nadu Tourism</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            min-height: 90vh;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            display: flex;
+            min-height: 600px;
+        }
+
+        .sidebar {
+            width: 300px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-right: 1px solid #e9ecef;
+        }
+
+        .profile-section {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .profile-section h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .auth-buttons {
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: #3498db;
+            color: white;
+        }
+
+        .btn-secondary {
+            background: #95a5a6;
+            color: white;
+        }
+
+        .btn-success {
+            background: #27ae60;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .user-info {
+            display: none;
+            text-align: center;
+        }
+
+        .user-info h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .chat-history {
+            margin-top: 20px;
+        }
+
+        .chat-history h4 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .chat-list {
+            list-style: none;
+        }
+
+        .chat-item {
+            padding: 12px;
+            background: white;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            cursor: pointer;
+            border-left: 4px solid #3498db;
+            transition: all 0.3s ease;
+        }
+
+        .chat-item:hover {
+            background: #e3f2fd;
+            transform: translateX(5px);
+        }
+
+        .chat-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 15px;
+            max-width: 70%;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .user-message {
+            background: #3498db;
+            color: white;
+            margin-left: auto;
+            border-bottom-right-radius: 5px;
+        }
+
+        .bot-message {
+            background: white;
+            color: #2c3e50;
+            border: 1px solid #e9ecef;
+            border-bottom-left-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .city-info {
+            background: white;
+            border: 2px solid #27ae60;
+            border-radius: 10px;
+            padding: 0;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .city-header {
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .city-content {
+            padding: 20px;
+        }
+
+        .city-section {
+            margin-bottom: 15px;
+        }
+
+        .city-section h4 {
+            color: #27ae60;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #e9ecef;
+            padding-bottom: 5px;
+        }
+
+        .city-section ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .city-section li {
+            padding: 5px 0;
+            border-bottom: 1px solid #f8f9fa;
+        }
+
+        .city-section li:last-child {
+            border-bottom: none;
+        }
+
+        .chat-input {
+            display: flex;
+            gap: 10px;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .chat-input input:focus {
+            border-color: #3498db;
+        }
+
+        .chat-input button {
+            padding: 15px 25px;
+            background: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .chat-input button:hover {
+            background: #219a52;
+            transform: translateY(-2px);
+        }
+
+        .chat-input button:disabled {
+            background: #95a5a6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 40px;
+            color: #7f8c8d;
+        }
+
+        .welcome-message h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+        }
+
+        .modal-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            max-width: 90%;
+        }
+
+        .modal h3 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .error-message {
+            color: #e74c3c;
+            font-size: 14px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .success-message {
+            color: #27ae60;
+            font-size: 14px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .logout-btn {
+            background: #e74c3c;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .typing-indicator {
+            display: none;
+            padding: 15px;
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            max-width: 70%;
+            border-bottom-left-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .typing-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .typing-dot {
+            width: 8px;
+            height: 8px;
+            background: #95a5a6;
+            border-radius: 50%;
+            animation: typing 1.4s infinite ease-in-out;
+        }
+
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+
+        @keyframes typing {
+            0%, 80%, 100% { transform: scale(0.8); opacity: 0.5; }
+            40% { transform: scale(1); opacity: 1; }
+        }
+
+        .quick-cities {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+
+        .quick-city-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .quick-city-btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌴 Tamil Nadu Tourism</h1>
+            <p>Discover the incredible beauty of Tamil Nadu</p>
+        </div>
+
+        <div class="main-content">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="profile-section">
+                    <h3>👤 Profile</h3>
+                    <div class="auth-buttons" id="authButtons">
+                        <button class="btn btn-primary" onclick="openLoginModal()">Login</button>
+                        <button class="btn btn-secondary" onclick="openSignupModal()">Sign Up</button>
+                    </div>
+                    <div class="user-info" id="userInfo">
+                        <h4 id="userName">Welcome, User!</h4>
+                        <button class="logout-btn" onclick="logout()">Logout</button>
+                    </div>
+                </div>
+
+                <div class="chat-history">
+                    <h4>💬 Recent Chats</h4>
+                    <ul class="chat-list" id="chatList">
+                        <li class="chat-item">No chat history yet</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Chat Area -->
+            <div class="chat-content">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message">
+                        <h3>Welcome to Tamil Nadu Tourism! 🎉</h3>
+                        <p>Please login to start chatting with our tourism assistant</p>
+                    </div>
+                </div>
+
+                <div class="chat-input">
+                    <input type="text" id="messageInput" placeholder="Type your message about Tamil Nadu tourism..." disabled>
+                    <button id="sendButton" onclick="sendMessage()" disabled>Send</button>
+                </div>
+
+                <!-- Quick Cities -->
+                <div class="quick-cities" id="quickCities" style="display: none;">
+                    <button class="quick-city-btn" onclick="quickCity('chennai')">Chennai</button>
+                    <button class="quick-city-btn" onclick="quickCity('madurai')">Madurai</button>
+                    <button class="quick-city-btn" onclick="quickCity('coimbatore')">Coimbatore</button>
+                    <button class="quick-city-btn" onclick="quickCity('trichy')">Trichy</button>
+                    <button class="quick-city-btn" onclick="quickCity('erode')">Erode</button>
+                    <button class="quick-city-btn" onclick="quickCity('salem')">Salem</button>
+                    <button class="quick-city-btn" onclick="quickCity('thanjavur')">Thanjavur</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <h3>🔐 Login</h3>
+            <div class="form-group">
+                <label>Username:</label>
+                <input type="text" id="loginUsername" placeholder="Enter your username">
+            </div>
+            <div class="form-group">
+                <label>Password:</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password">
+            </div>
+            <div class="error-message" id="loginError"></div>
+            <div class="success-message" id="loginSuccess"></div>
+            <div class="modal-buttons">
+                <button class="btn btn-primary" onclick="login()">Login</button>
+                <button class="btn btn-secondary" onclick="closeLoginModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <h3>📝 Sign Up</h3>
+            <div class="form-group">
+                <label>Full Name:</label>
+                <input type="text" id="signupName" placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label>Username:</label>
+                <input type="text" id="signupUsername" placeholder="Choose a username">
+            </div>
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email" id="signupEmail" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <label>Password:</label>
+                <input type="password" id="signupPassword" placeholder="Create a password (min. 6 characters)">
+            </div>
+            <div class="error-message" id="signupError"></div>
+            <div class="success-message" id="signupSuccess"></div>
+            <div class="modal-buttons">
+                <button class="btn btn-success" onclick="signup()">Sign Up</button>
+                <button class="btn btn-secondary" onclick="closeSignupModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Typing Indicator -->
+    <div class="typing-indicator" id="typingIndicator">
+        <div class="typing-dots">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+        </div>
+    </div>
+
+    <script>
+        const RASA_SERVER_URL = 'http://localhost:5005/webhooks/rest/webhook';
+        let currentUser = null;
+        let currentToken = null;
+
+        // Check if user is already logged in
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedUser = localStorage.getItem('user');
+            
+            if (savedUser) {
+                currentUser = JSON.parse(savedUser);
+                updateUIAfterLogin();
+            }
+        });
+
+        // Modal functions
+        function openLoginModal() {
+            document.getElementById('loginModal').style.display = 'block';
+        }
+
+        function closeLoginModal() {
+            document.getElementById('loginModal').style.display = 'none';
+            clearModalMessages('login');
+        }
+
+        function openSignupModal() {
+            document.getElementById('signupModal').style.display = 'block';
+        }
+
+        function closeSignupModal() {
+            document.getElementById('signupModal').style.display = 'none';
+            clearModalMessages('signup');
+        }
+
+        function clearModalMessages(type) {
+            document.getElementById(`${type}Error`).style.display = 'none';
+            document.getElementById(`${type}Success`).style.display = 'none';
+        }
+
+        function showMessage(elementId, message, isError = true) {
+            const element = document.getElementById(elementId);
+            element.textContent = message;
+            element.style.display = 'block';
+            element.style.color = isError ? '#e74c3c' : '#27ae60';
+        }
+
+        // Auth functions
+        async function login() {
+            const username = document.getElementById('loginUsername').value;
+            const password = document.getElementById('loginPassword').value;
+
+            if (!username || !password) {
+                showMessage('loginError', 'Please fill in all fields');
+                return;
+            }
+
+            try {
+                // For demo purposes - auto login with any credentials
+                currentUser = {
+                    id: '1569',
+                    name: username,
+                    username: username
+                };
+                
+                // Save to localStorage
+                localStorage.setItem('user', JSON.stringify(currentUser));
+                
+                showMessage('loginSuccess', 'Login successful!', false);
+                setTimeout(() => {
+                    closeLoginModal();
+                    updateUIAfterLogin();
+                }, 1000);
+                
+            } catch (error) {
+                showMessage('loginError', 'Login failed. Please try again.');
+            }
+        }
+
+        async function signup() {
+            const name = document.getElementById('signupName').value;
+            const username = document.getElementById('signupUsername').value;
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+
+            if (!name || !username || !email || !password) {
+                showMessage('signupError', 'Please fill in all fields');
+                return;
+            }
+
+            if (password.length < 6) {
+                showMessage('signupError', 'Password must be at least 6 characters');
+                return;
+            }
+
+            try {
+                // For demo purposes - auto signup
+                showMessage('signupSuccess', 'Account created successfully! Please login.', false);
+                setTimeout(() => {
+                    closeSignupModal();
+                    openLoginModal();
+                }, 1500);
+            } catch (error) {
+                showMessage('signupError', 'Signup failed. Please try again.');
+            }
+        }
+
+        function logout() {
+            currentUser = null;
+            currentToken = null;
+            
+            localStorage.removeItem('user');
+            
+            updateUIAfterLogout();
+            clearChatMessages();
+        }
+
+        function updateUIAfterLogin() {
+            document.getElementById('authButtons').style.display = 'none';
+            document.getElementById('userInfo').style.display = 'block';
+            document.getElementById('userName').textContent = `Welcome, ${currentUser.name}!`;
+            
+            document.getElementById('messageInput').disabled = false;
+            document.getElementById('sendButton').disabled = false;
+            document.getElementById('quickCities').style.display = 'flex';
+            
+            document.querySelector('.welcome-message').innerHTML = `
+                <h3>Welcome, ${currentUser.name}! 🎉</h3>
+                <p>Ask me anything about Tamil Nadu tourism - temples, beaches, hill stations, food, and more!</p>
+                <p><strong>Try asking about:</strong> Chennai, Madurai, Coimbatore, Trichy, Erode, etc.</p>
+            `;
+        }
+
+        function updateUIAfterLogout() {
+            document.getElementById('authButtons').style.display = 'flex';
+            document.getElementById('userInfo').style.display = 'none';
+            document.getElementById('quickCities').style.display = 'none';
+            
+            document.getElementById('messageInput').disabled = true;
+            document.getElementById('sendButton').disabled = true;
+            
+            document.querySelector('.welcome-message').innerHTML = `
+                <h3>Welcome to Tamil Nadu Tourism! 🎉</h3>
+                <p>Please login to start chatting with our tourism assistant</p>
+            `;
+            
+            document.getElementById('chatList').innerHTML = '<li class="chat-item">No chat history yet</li>';
+        }
+
+        // Chat functions
+        async function sendMessage() {
+            const messageInput = document.getElementById('messageInput');
+            const message = messageInput.value.trim();
+
+            if (!message) return;
+
+            // Add user message to chat
+            addMessageToChat('user', message);
+            messageInput.value = '';
+
+            // Show typing indicator
+            showTypingIndicator();
+
+            try {
+                const response = await fetch(RASA_SERVER_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        sender: currentUser?.id || 'user',
+                        message: message
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const data = await response.json();
+
+                // Hide typing indicator
+                hideTypingIndicator();
+
+                if (data && data.length > 0) {
+                    // Add bot message to chat
+                    const botMessage = data[0].text;
+                    addMessageToChat('bot', botMessage);
+                } else {
+                    addMessageToChat('bot', 'Sorry, I encountered an error. Please try again.');
+                }
+            } catch (error) {
+                hideTypingIndicator();
+                addMessageToChat('bot', 'Sorry, I\'m having trouble connecting to the tourism assistant. Please make sure the Rasa server is running on port 5005.');
+            }
+        }
+
+        function quickCity(cityName) {
+            document.getElementById('messageInput').value = cityName;
+            sendMessage();
+        }
+
+        function addMessageToChat(role, content) {
+            const chatMessages = document.getElementById('chatMessages');
+            
+            // Remove welcome message if it exists
+            const welcomeMessage = chatMessages.querySelector('.welcome-message');
+            if (welcomeMessage) {
+                welcomeMessage.remove();
+            }
+
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${role}-message`;
+            
+            // Check if content contains city information format
+            if (content.includes('**') && content.includes('•')) {
+                // Format city information
+                const lines = content.split('\n');
+                let formattedContent = '';
+                
+                for (let line of lines) {
+                    if (line.startsWith('**') && line.endsWith('**')) {
+                        formattedContent += `<strong>${line.replace(/\*\*/g, '')}</strong><br>`;
+                    } else if (line.startsWith('*') && line.endsWith('*')) {
+                        formattedContent += `<em>${line.replace(/\*/g, '')}</em><br>`;
+                    } else if (line.startsWith('•')) {
+                        formattedContent += `• ${line.substring(1)}<br>`;
+                    } else if (line.trim() !== '') {
+                        formattedContent += `${line}<br>`;
+                    }
+                }
+                
+                messageDiv.innerHTML = formattedContent;
+            } else {
+                messageDiv.textContent = content;
+            }
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function showTypingIndicator() {
+            const typingIndicator = document.getElementById('typingIndicator');
+            typingIndicator.style.display = 'block';
+            const chatMessages = document.getElementById('chatMessages');
+            chatMessages.appendChild(typingIndicator);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function hideTypingIndicator() {
+            const typingIndicator = document.getElementById('typingIndicator');
+            typingIndicator.style.display = 'none';
+        }
+
+        function clearChatMessages() {
+            document.getElementById('chatMessages').innerHTML = `
+                <div class="welcome-message">
+                    <h3>Welcome to Tamil Nadu Tourism! 🎉</h3>
+                    <p>Please login to start chatting with our tourism assistant</p>
+                </div>
+            `;
+        }
+
+        // Enter key to send message
+        document.getElementById('messageInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const loginModal = document.getElementById('loginModal');
+            const signupModal = document.getElementById('signupModal');
+            
+            if (event.target === loginModal) {
+                closeLoginModal();
+            }
+            if (event.target === signupModal) {
+                closeSignupModal();
+            }
+        }
+    </script>
+</body>
+</html>

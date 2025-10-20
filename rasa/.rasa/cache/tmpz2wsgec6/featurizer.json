@@ -1,0 +1,60 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "ask_coimbatore": 0,
+        "ask_erode": 1,
+        "ask_food": 2,
+        "ask_madurai": 3,
+        "ask_places": 4,
+        "ask_salem": 5,
+        "ask_temples": 6,
+        "ask_thanjavur": 7,
+        "ask_trichy": 8,
+        "back": 9,
+        "bot_challenge": 10,
+        "goodbye": 11,
+        "greet": 12,
+        "nlu_fallback": 13,
+        "out_of_scope": 14,
+        "restart": 15,
+        "session_start": 16
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "utter_ask_coimbatore": 13,
+        "utter_ask_erode": 14,
+        "utter_ask_food": 15,
+        "utter_ask_madurai": 16,
+        "utter_ask_places": 17,
+        "utter_ask_salem": 18,
+        "utter_ask_temples": 19,
+        "utter_ask_thanjavur": 20,
+        "utter_ask_trichy": 21,
+        "utter_goodbye": 22,
+        "utter_greet": 23,
+        "utter_iamabot": 24
+      },
+      "entities": {},
+      "slots": {},
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

@@ -1,0 +1,19 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhKDU5Pzc3NS8lviAnMTm1uLY2FgAyPx//": "action_recommend_places",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhKDU5Pzc3NS8lviAnMTm1uJY44zC0EWFwLABF9UJP": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohObOkMj4zLy2/tjYWAFvfHTI=": "action_get_city_info",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohObOkMj4zLy2/ljhz0lNL4hF68BkXCwAM+TuH": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohObOkMj4zLy2/ljhz0lNL4hF6KDYOl7OKUpPzc3NT81LiC3ISk1OLa2tjARUYWdU=": "action_recommend_places",
+    "eJyljlEKgCAQRK/iATqBV4lYxLZY0FV0C0K8e0JBHxEI/c3AvMeMpQ6qxIQ7GCsUWKtyBWDjUau7OMqC3LZbxtQ2xK2KVpbkAOIl1D7PigIP81v3dSuhDd4jzxCdsZg7dS+sQzydRWB8JQ==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taS2NhYA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpbhMiAUAQvc0lw==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpeSZQMAVyZkllfGZeWn5tbWxAOwgUBg=": "action_get_city_info",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpeSZQMAVyZkllfGZeWn5RJqTnloSj9CDz7hYAFMkbm0=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohPT8/JakytbY2FgAh+hxX": "utter_goodbye",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohPT8/JakytZaAKaUlJalF8TDFuE2JBQCMqTcN": "action_listen",
+    "eJydjsEJwCAQBFuxgFRgKyGImCUIesp55iPXewTzD+S3A8Ow+9DNjMq4nQ8SC1kz1nDkM6x5IcUmoOn2Bp5OpIlizcWA6Eeji4DdUv8VPl4wQskZdLqafEBTPR4m6FLl": "action_recommend_places",
+    "eJydjlEKgCAQRK+yB+gEXiVCxIYQdIt160e6e4L99aH0NwNvHjOXe6JyCC7rvIadDZUWLLsEQ2+JISu4smeGVCZwrWpoE0DvjuNUhdiG/jN0Xgj8nhJ4tUd0HnlQ95kNiJcH7ZN1NQ==": "action_listen"
+  }
+}

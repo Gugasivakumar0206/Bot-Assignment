@@ -1,0 +1,273 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - vanakkam
+    - namaste
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - thanks bye
+    - poyittu varen
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you human?
+    - who are you?
+    - what are you?
+
+- intent: ask_places
+  examples: |
+    - places to visit
+    - tourist places
+    - where to go in tamil nadu
+    - popular destinations
+
+- intent: ask_temples
+  examples: |
+    - temples in tamil nadu
+    - famous temples
+    - which temples to visit
+    - religious places
+
+- intent: ask_food
+  examples: |
+    - tamil nadu food
+    - local cuisine
+    - what to eat
+    - famous foods
+
+# District Intents
+- intent: ask_chennai
+  examples: |
+    - tell me about chennai
+    - chennai information
+    - about chennai city
+    - what is chennai famous for
+
+- intent: ask_kanchipuram
+  examples: |
+    - tell me about kanchipuram
+    - kanchi information
+    - about kanchipuram
+    - kanchipuram tourism
+
+- intent: ask_thiruvallur
+  examples: |
+    - tell me about thiruvallur
+    - thiruvallur information
+    - about thiruvallur district
+
+- intent: ask_cuddalore
+  examples: |
+    - tell me about cuddalore
+    - cuddalore information
+    - about cuddalore district
+
+- intent: ask_vellore
+  examples: |
+    - tell me about vellore
+    - vellore information
+    - about vellore district
+
+- intent: ask_dharmapuri
+  examples: |
+    - tell me about dharmapuri
+    - dharmapuri information
+    - about dharmapuri district
+
+- intent: ask_tiruvannamalai
+  examples: |
+    - tell me about tiruvannamalai
+    - tiruvannamalai information
+    - about tiruvannamalai district
+
+- intent: ask_viluppuram
+  examples: |
+    - tell me about viluppuram
+    - viluppuram information
+    - about viluppuram district
+
+- intent: ask_salem
+  examples: |
+    - tell me about salem
+    - salem information
+    - about salem district
+
+- intent: ask_namakkal
+  examples: |
+    - tell me about namakkal
+    - namakkal information
+    - about namakkal district
+
+- intent: ask_erode
+  examples: |
+    - tell me about erode
+    - erode information
+    - about erode district
+
+- intent: ask_tiruppur
+  examples: |
+    - tell me about tiruppur
+    - tiruppur information
+    - about tiruppur district
+
+- intent: ask_coimbatore
+  examples: |
+    - tell me about coimbatore
+    - coimbatore information
+    - about coimbatore district
+
+- intent: ask_nilgiris
+  examples: |
+    - tell me about nilgiris
+    - nilgiris information
+    - about ooty district
+    - udhagamandalam
+
+- intent: ask_dindigul
+  examples: |
+    - tell me about dindigul
+    - dindigul information
+    - about dindigul district
+
+- intent: ask_karur
+  examples: |
+    - tell me about karur
+    - karur information
+    - about karur district
+
+- intent: ask_tiruchirappalli
+  examples: |
+    - tell me about tiruchirappalli
+    - trichy information
+    - about trichy district
+
+- intent: ask_perambalur
+  examples: |
+    - tell me about perambalur
+    - perambalur information
+    - about perambalur district
+
+- intent: ask_ariyalur
+  examples: |
+    - tell me about ariyalur
+    - ariyalur information
+    - about ariyalur district
+
+- intent: ask_thanjavur
+  examples: |
+    - tell me about thanjavur
+    - thanjavur information
+    - about thanjavur district
+
+- intent: ask_pudukkottai
+  examples: |
+    - tell me about pudukkottai
+    - pudukkottai information
+    - about pudukkottai district
+
+- intent: ask_sivaganga
+  examples: |
+    - tell me about sivaganga
+    - sivaganga information
+    - about sivaganga district
+
+- intent: ask_madurai
+  examples: |
+    - tell me about madurai
+    - madurai information
+    - about madurai district
+
+- intent: ask_theni
+  examples: |
+    - tell me about theni
+    - theni information
+    - about theni district
+
+- intent: ask_virudhunagar
+  examples: |
+    - tell me about virudhunagar
+    - virudhunagar information
+    - about virudhunagar district
+
+- intent: ask_ramanathapuram
+  examples: |
+    - tell me about ramanathapuram
+    - rameswaram information
+    - about ramanathapuram district
+
+- intent: ask_thoothukudi
+  examples: |
+    - tell me about thoothukudi
+    - thoothukudi information
+    - about thoothukudi district
+
+- intent: ask_tirunelveli
+  examples: |
+    - tell me about tirunelveli
+    - tirunelveli information
+    - about tirunelveli district
+
+- intent: ask_kanniyakumari
+  examples: |
+    - tell me about kanniyakumari
+    - kanyakumari information
+    - about kanyakumari district
+
+- intent: ask_krishnagiri
+  examples: |
+    - tell me about krishnagiri
+    - krishnagiri information
+    - about krishnagiri district
+
+- intent: ask_nagapattinam
+  examples: |
+    - tell me about nagapattinam
+    - nagapattinam information
+    - about nagapattinam district
+
+- intent: ask_neyveli
+  examples: |
+    - tell me about neyveli
+    - neyveli information
+    - about neyveli district
+
+# Missing Districts Added Below
+- intent: ask_tirupattur
+  examples: |
+    - tell me about tirupattur
+    - tirupattur information
+    - about tirupattur district
+
+- intent: ask_kallakurichi
+  examples: |
+    - tell me about kallakurichi
+    - kallakurichi information
+    - about kallakurichi district
+
+- intent: ask_ranipet
+  examples: |
+    - tell me about ranipet
+    - ranipet information
+    - about ranipet district
+
+- intent: ask_mayiladuthurai
+  examples: |
+    - tell me about mayiladuthurai
+    - mayiladuthurai information
+    - about mayiladuthurai district
+
+- intent: ask_thiruvarur
+  examples: |
+    - tell me about thiruvarur
+    - thiruvarur information
+    - about thiruvarur district

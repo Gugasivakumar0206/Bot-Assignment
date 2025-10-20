@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Nadu Tourism</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: #e74c3c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 1.5em;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .profile {
+            padding: 12px 20px;
+            background: #2c3e50;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9em;
+        }
+
+        .recent-chats {
+            padding: 10px 20px;
+            background: #34495e;
+            color: white;
+            text-align: center;
+            font-size: 0.8em;
+        }
+
+        .connection-status {
+            padding: 8px;
+            background: #f39c12;
+            color: white;
+            text-align: center;
+            font-size: 0.8em;
+        }
+
+        .connection-status.connected {
+            background: #27ae60;
+        }
+
+        .connection-status.error {
+            background: #e74c3c;
+        }
+
+        .chat-area {
+            flex: 1;
+            overflow-y: auto;
+            padding: 15px;
+            background: #f8f9fa;
+        }
+
+        .message {
+            margin-bottom: 12px;
+            padding: 10px 15px;
+            border-radius: 18px;
+            max-width: 85%;
+            word-wrap: break-word;
+            line-height: 1.4;
+        }
+
+        .user-message {
+            background: #3498db;
+            color: white;
+            margin-left: auto;
+            border-bottom-right-radius: 5px;
+        }
+
+        .bot-message {
+            background: white;
+            color: #2c3e50;
+            border: 1px solid #e0e0e0;
+            border-bottom-left-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .error-message {
+            background: #e74c3c;
+            color: white;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        .quick-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 15px;
+            background: #ecf0f1;
+            border-top: 1px solid #ddd;
+        }
+
+        .city-button {
+            padding: 8px 12px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 0.8em;
+            transition: background 0.3s;
+        }
+
+        .city-button:hover {
+            background: #c0392b;
+        }
+
+        .input-area {
+            padding: 15px;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            gap: 10px;
+        }
+
+        .text-input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #bdc3c7;
+            border-radius: 25px;
+            outline: none;
+            font-size: 1em;
+        }
+
+        .text-input:focus {
+            border-color: #3498db;
+        }
+
+        .send-button {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+
+        .send-button:hover {
+            background: #c0392b;
+        }
+
+        .typing-indicator {
+            color: #7f8c8d;
+            font-style: italic;
+            text-align: center;
+            padding: 5px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Tamil Nadu Tourism</h1>
+            <p>Discover the incredible beauty of Tamil Nadu</p>
+        </div>
+
+        <div class="profile">
+            <span>Welcome, 15691</span>
+            <span>Logout</span>
+        </div>
+
+        <div class="recent-chats">
+            No chat history yet
+        </div>
+
+        <div class="connection-status" id="connectionStatus">
+            🔄 Testing connection to Rasa server...
+        </div>
+
+        <div class="chat-area" id="chatArea">
+            <div class="message bot-message">
+                Hello! I'm your Tamil Nadu Tourism assistant. 🎉 I can help you explore amazing places like Madurai, Coimbatore, Trichy, and more. How can I assist you today?
+            </div>
+        </div>
+
+        <div class="quick-actions">
+            <button class="city-button" onclick="sendQuickMessage('Madurai')">Madurai</button>
+            <button class="city-button" onclick="sendQuickMessage('Coimbatore')">Coimbatore</button>
+            <button class="city-button" onclick="sendQuickMessage('Trichy')">Trichy</button>
+            <button class="city-button" onclick="sendQuickMessage('Erode')">Erode</button>
+            <button class="city-button" onclick="sendQuickMessage('Salem')">Salem</button>
+            <button class="city-button" onclick="sendQuickMessage('Thanjavur')">Thanjavur</button>
+        </div>
+
+        <div class="input-area">
+            <input type="text" class="text-input" id="messageInput" 
+                   placeholder="Ask about Tamil Nadu tourism..." onkeypress="handleKeyPress(event)">
+            <button class="send-button" onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script>
+        // Try different ports - start with 5005, fallback to 5055
+        const PORTS = [5005, 5055, 5006];
+        let currentPort = PORTS[0];
+        let rasaServerUrl = `http://localhost:${currentPort}/webhooks/rest/webhook`;
+        
+        const chatArea = document.getElementById('chatArea');
+        const messageInput = document.getElementById('messageInput');
+        const connectionStatus = document.getElementById('connectionStatus');
+
+        // Test connection when page loads
+        window.addEventListener('load', testConnection);
+
+        async function testConnection() {
+            connectionStatus.textContent = '🔄 Testing connection to Rasa server...';
+            
+            for (const port of PORTS) {
+                const testUrl = `http://localhost:${port}/webhooks/rest/webhook`;
+                connectionStatus.textContent = `🔄 Trying port ${port}...`;
+                
+                try {
+                    const response = await fetch(testUrl, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            sender: 'test_user',
+                            message: 'hello'
+                        })
+                    });
+
+                    if (response.ok) {
+                        currentPort = port;
+                        rasaServerUrl = testUrl;
+                        connectionStatus.textContent = `✅ Connected to Tamil Nadu Tourism Assistant (Port ${port})`;
+                        connectionStatus.className = 'connection-status connected';
+                        console.log(`Connected successfully on port ${port}`);
+                        return;
+                    }
+                } catch (error) {
+                    console.log(`Port ${port} failed:`, error.message);
+                    continue;
+                }
+            }
+            
+            // If all ports fail
+            connectionStatus.textContent = '❌ Cannot connect to Rasa server. Please start the server.';
+            connectionStatus.className = 'connection-status error';
+            addMessage('I cannot connect to the tourism assistant right now. Please make sure the Rasa server is running.', 'bot');
+        }
+
+        async function sendMessage() {
+            const message = messageInput.value.trim();
+            if (!message) return;
+
+            // Add user message to chat
+            addMessage(message, 'user');
+            messageInput.value = '';
+
+            // Show typing indicator
+            const typingIndicator = document.createElement('div');
+            typingIndicator.className = 'typing-indicator';
+            typingIndicator.textContent = 'Tamil Nadu Assistant is typing...';
+            chatArea.appendChild(typingIndicator);
+            chatArea.scrollTop = chatArea.scrollHeight;
+
+            try {
+                const response = await fetch(rasaServerUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        sender: 'user_' + Date.now(),
+                        message: message
+                    })
+                });
+
+                // Remove typing indicator
+                typingIndicator.remove();
+
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data && data.length > 0) {
+                        data.forEach(msg => {
+                            if (msg.text) {
+                                addMessage(msg.text, 'bot');
+                            }
+                        });
+                    } else {
+                        addMessage('I understand you want information about Tamil Nadu tourism. How can I help you specifically?', 'bot');
+                    }
+                } else {
+                    addMessage('Sorry, I am having trouble connecting right now. Please make sure the Rasa server is running.', 'bot');
+                    connectionStatus.textContent = '❌ Connection lost. Please restart Rasa server.';
+                    connectionStatus.className = 'connection-status error';
+                }
+            } catch (error) {
+                typingIndicator.remove();
+                addMessage('Error: Cannot connect to Tamil Nadu Tourism Assistant. Please make sure the Rasa server is running.', 'bot');
+                connectionStatus.textContent = '❌ Connection error. Please check Rasa server.';
+                connectionStatus.className = 'connection-status error';
+                console.error('Connection error:', error);
+            }
+        }
+
+        function sendQuickMessage(city) {
+            const message = `Tell me about ${city}`;
+            messageInput.value = message;
+            sendMessage();
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        function addMessage(text, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}-message`;
+            messageDiv.textContent = text;
+            
+            chatArea.appendChild(messageDiv);
+            chatArea.scrollTop = chatArea.scrollHeight;
+        }
+
+        // Add instructions for the user
+        function addHelpMessage() {
+            const helpMessage = `
+Try asking me about:
+• "places to visit in Tamil Nadu"
+• "famous temples" 
+• "local food"
+• Or click any city button above!
+            `.trim();
+            addMessage(helpMessage, 'bot');
+        }
+
+        // Show help after connection
+        setTimeout(addHelpMessage, 1000);
+    </script>
+</body>
+</html>

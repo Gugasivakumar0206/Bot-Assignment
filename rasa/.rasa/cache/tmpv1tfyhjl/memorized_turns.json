@@ -1,0 +1,15 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohM6+wNLMoNT45s6SytjYWALZCHoM=": "action_provide_city_info",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohM6+wNLMoNT45s6SyljijCoryyzJTIFriM/PS8gmZGgsAjNk/4g==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3BChdnB1fkl9alFmcW1sbCwCX1B4f": "utter_ask_city",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3BChdnB1fkl9alFmcW0vApNKSktSieJCG5MySSgJGxQIAo1U7Cw==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohPT8/JakytbY2FgAh+hxX": "utter_goodbye",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohPT8/JakytZaAKaUlJalF8TDFuE2JBQCMqTcN": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taS2NhYA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpbhMiAUAQvc0lw==": "action_listen",
+    "eJydjtEJgDAMBVfJAE7QVURCKUECGjVNBSnZ3UL9L/j3Do7jzdUnqKfSjTEZHxKg9oESdwrwwcbZSJpbMmlzWBpagFWJzAeNYkaKXf1XGLxguQorYWJ73JcX30RRaQ==": "action_provide_city_info",
+    "eJydjtEJgDAMRFfJAE7QVURC0SgBTTWmgpTubqH+V/y7g3eP61PuIO1KF/rROIiDVAOK38jBW1Y+jaSw8SQtDEup5mBRIssNRzQjxYr+MzResByRlXBkuz+qdg0XT3WCLHNoWYcH0B5yyA==": "action_listen"
+  }
+}

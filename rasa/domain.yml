@@ -1,0 +1,467 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - iamabot
+  - ask_places
+  - ask_temples
+  - ask_food
+  - ask_chennai
+  - ask_coimbatore
+  - ask_kallakurichi
+  - ask_kanchipuram
+  - ask_pudukkottai
+  - ask_ramanathapuram
+  - ask_ranipet
+  - ask_salem
+  - ask_sivaganga
+  - ask_thanjavur
+  - ask_thoothukudi
+  - ask_thiruvallur
+  - ask_thiruvarur
+  - ask_trichy
+  - ask_theni
+  - ask_nagapattinam
+  - ask_kanniyakumari
+  - ask_ariyalur
+  - ask_chengalpattu
+  - ask_cuddalore
+  - ask_dharmapuri
+  - ask_karur
+  - ask_krishnagiri
+  - ask_mayiladuthurai
+  - ask_namakkal
+  - ask_perambalur
+  - ask_tenkasi
+  - ask_nilgiris
+  - ask_tiruchirappalli
+  - ask_tirunelveli
+  - ask_tirupathur
+  - ask_tiruppur
+  - ask_tiruvannamalai
+  - ask_vellore
+  - ask_viluppuram
+  - ask_virudhunagar
+  - ask_dindigul
+  - ask_erode
+  - ask_madurai
+
+responses:
+  # Basic conversation responses
+  utter_greet:
+  - text: "Hello! How can I help you with information about Tamil Nadu districts today?"
+  - text: "Hi there! I can tell you about any district in Tamil Nadu. What would you like to know?"
+  - text: "Welcome! I'm here to provide information about Tamil Nadu's 38 districts. How can I assist you?"
+
+  utter_goodbye:
+  - text: "Goodbye! Have a great day exploring Tamil Nadu! 🇮🇳"
+  - text: "Farewell! Hope you enjoyed learning about Tamil Nadu districts!"
+  - text: "Thank you for chatting! Come back anytime for more information about Tamil Nadu!"
+
+  utter_iamabot:
+  - text: "I'm a chatbot designed to provide information about Tamil Nadu's 38 districts and their attractions."
+
+  # General category responses
+  utter_ask_places:
+  - text: "I can tell you about tourist spots in any Tamil Nadu district! Which district are you interested in?"
+
+  utter_ask_temples:
+  - text: "Tamil Nadu is famous for its beautiful temples! Which district's temples would you like to know about?"
+
+  utter_ask_food:
+  - text: "Each district in Tamil Nadu has its own culinary specialties! Which district's food are you curious about?"
+
+  # District responses - ALL 38 DISTRICTS
+  utter_ask_chennai:
+  - text: |
+      **Chennai District** 🏙️
+      **Nicknames**: Gateway to South India, Detroit of India
+      **Tourist Spots**: Marina Beach, Kapaleeshwarar Temple, San Thome Basilica, Fort St. George
+      **Temples**: Kapaleeshwarar Temple, Parthasarathy Temple
+      **Famous Items**: Silk Sarees, Brassware, Handicrafts
+      **Famous Food**: Filter Coffee, Idli, Dosa, Chettinad Chicken
+      **Best Hotels/Restaurants**: Local vegetarian hotels, South Indian family restaurants
+
+  utter_ask_coimbatore:
+  - text: |
+      **Coimbatore District** 🏭
+      **Nicknames**: Manchester of South India
+      **Tourist Spots**: Marudhamalai Temple, VOC Park, Siruvani Waterfalls
+      **Temples**: Perur Pateeswarar Temple
+      **Famous Items**: Textiles, Wet Grinder, Coimbatore Sarees
+      **Famous Food**: Kaalaan, Biryani, South Indian meals
+      **Best Hotels/Restaurants**: Popular local eateries and family restaurants
+
+  utter_ask_kallakurichi:
+  - text: |
+      **Kallakurichi District** 🌾
+      **Nicknames**: Agricultural Hub
+      **Tourist Spots**: Kalrayan Hills, Veeranarayanapuram Falls
+      **Temples**: Amman temples and local shrines
+      **Famous Items**: Agriculture products, Handicrafts
+      **Famous Food**: Traditional Tamil food
+      **Best Hotels/Restaurants**: Local family hotels
+
+  utter_ask_kanchipuram:
+  - text: |
+      **Kanchipuram District** 🛕
+      **Nicknames**: Silk City, Temple City
+      **Tourist Spots**: Ekambareswarar Temple, Kamakshi Amman Temple, Kanchi Kudil
+      **Temples**: Ekambareswarar Temple, Kamakshi Amman Temple
+      **Famous Items**: Kanchipuram Silk Sarees
+      **Famous Food**: Kanchipuram Idli, Pongal, Sambar
+      **Best Hotels/Restaurants**: Local vegetarian restaurants near temples
+
+  utter_ask_pudukkottai:
+  - text: |
+      **Pudukkottai District** 🏰
+      **Nicknames**: Rich in History
+      **Tourist Spots**: Pudukottai Palace, Sittannavasal Caves
+      **Temples**: Avudaiyarkoil Temple
+      **Famous Items**: Handicrafts, Agriculture produce
+      **Famous Food**: Traditional South Indian cuisine
+      **Best Hotels/Restaurants**: Family-run hotels near heritage sites
+
+  utter_ask_ramanathapuram:
+  - text: |
+      **Ramanathapuram District** 🌴
+      **Nicknames**: Land of Temples and Beaches
+      **Tourist Spots**: Ramanathaswamy Temple, Rameswaram Island
+      **Temples**: Ramanathaswamy Temple
+      **Famous Items**: Salt, Fishing nets
+      **Famous Food**: Seafood, Coastal Tamil dishes
+      **Best Hotels/Restaurants**: Beachside local restaurants
+
+  utter_ask_ranipet:
+  - text: |
+      **Ranipet District** 🏭
+      **Nicknames**: Industrial Hub
+      **Tourist Spots**: Religious temples, local markets
+      **Temples**: Veera Anjaneya Temple
+      **Famous Items**: Leather goods, Chemical industries
+      **Famous Food**: South Indian meals
+      **Best Hotels/Restaurants**: Local popular family restaurants
+
+  utter_ask_salem:
+  - text: |
+      **Salem District** ⛰️
+      **Nicknames**: Steel City, Mango City
+      **Tourist Spots**: Yercaud, 1008 Shiva Temple, Salem Fort
+      **Temples**: Sugavaneswarar Temple
+      **Famous Items**: Salem Mangoes, Silk
+      **Famous Food**: Salem Mangoes, Dosas, Biryani
+      **Best Hotels/Restaurants**: Popular eateries near Yercaud and local vegetarian spots
+
+  utter_ask_sivaganga:
+  - text: |
+      **Sivaganga District** 🌾
+      **Nicknames**: Historical and Agricultural
+      **Tourist Spots**: Sivaganga Palace, Sri Ramanathaswamy Temple
+      **Temples**: Sri Ramanathaswamy Temple
+      **Famous Items**: Jasmine, Handloom textiles
+      **Famous Food**: Traditional Tamil cuisine
+      **Best Hotels/Restaurants**: Family-run hotels and eateries
+
+  utter_ask_thanjavur:
+  - text: |
+      **Thanjavur District** 🎨
+      **Nicknames**: Rice Bowl of Tamil Nadu, Cultural Capital
+      **Tourist Spots**: Brihadeeswarar Temple (UNESCO), Thanjavur Palace, Saraswathi Mahal Library
+      **Temples**: Brihadeeswarar Temple
+      **Famous Items**: Thanjavur Paintings, Tanjore Veena
+      **Famous Food**: Elaneer Payasam, Chettinad Cuisine
+      **Best Hotels/Restaurants**: Local family-run hotels near temples
+
+  utter_ask_thoothukudi:
+  - text: |
+      **Thoothukudi District** 🌊
+      **Nicknames**: Sea Gateway of Tamil Nadu
+      **Tourist Spots**: Kailasanathar Temple, Thoothukudi Port
+      **Temples**: Kailasanathar Temple
+      **Famous Items**: Salt, Pearl fishing
+      **Famous Food**: Seafood specialties, South Indian meals
+      **Best Hotels/Restaurants**: Beachfront hotels and restaurants
+
+  utter_ask_thiruvallur:
+  - text: |
+      **Thiruvallur District** 🌿
+      **Nicknames**: Agricultural Hub
+      **Tourist Spots**: Poondi Reservoir, Pulicat Lake, Veeraraghava Perumal Temple
+      **Temples**: Veeraraghava Perumal Temple
+      **Famous Items**: Fresh agricultural products
+      **Famous Food**: Traditional South Indian vegetarian meals
+      **Best Hotels/Restaurants**: Local family-run hotels
+
+  utter_ask_thiruvarur:
+  - text: |
+      **Thiruvarur District** 🏞️
+      **Nicknames**: Land of Temples and Music
+      **Tourist Spots**: Thyagaraja Temple, Vennar River
+      **Temples**: Thyagaraja Temple
+      **Famous Items**: Carnatic music, Traditional agriculture
+      **Famous Food**: Tamil vegetarian cuisine
+      **Best Hotels/Restaurants**: Local eateries and lodges
+
+  utter_ask_trichy:
+  - text: |
+      **Trichy District** 🏰
+      **Nicknames**: Rock Fort City
+      **Tourist Spots**: Rock Fort Temple, Jambukeswarar Temple
+      **Temples**: Jambukeswarar Temple, Sri Ranganathaswamy Temple
+      **Famous Items**: Handloom fabric, Brass works
+      **Famous Food**: South Indian delicacies, Filter coffee
+      **Best Hotels/Restaurants**: Family restaurants, traditional eateries
+
+  utter_ask_theni:
+  - text: |
+      **Theni District** 🌄
+      **Nicknames**: Land of Fertile Valleys
+      **Tourist Spots**: Suruli Falls, Periyakulam
+      **Temples**: Sri Vandiyur Mariamman Temple
+      **Famous Items**: Cardamom, Tea, Coffee
+      **Famous Food**: South Indian meals, local snacks
+      **Best Hotels/Restaurants**: Hill station hotels and resorts
+
+  utter_ask_nagapattinam:
+  - text: |
+      **Nagapattinam District** 🌾
+      **Nicknames**: Coastal and Agrarian
+      **Tourist Spots**: Velankanni Church, Poompuhar Beach
+      **Temples**: Soundararajaperumal Temple
+      **Famous Items**: Fishing, Agriculture
+      **Famous Food**: Coastal Tamil cuisine, seafood
+      **Best Hotels/Restaurants**: Local seafood restaurants
+
+  utter_ask_kanniyakumari:
+  - text: |
+      **Kanniyakumari District** 🌅
+      **Nicknames**: Land's End of India
+      **Tourist Spots**: Vivekananda Rock Memorial, Kanyakumari Beach
+      **Temples**: Bhagavathy Amman Temple
+      **Famous Items**: Sea products, Handicrafts
+      **Famous Food**: Seafood, Kerala-style dishes
+      **Best Hotels/Restaurants**: Beachside hotels and restaurants
+
+  utter_ask_ariyalur:
+  - text: |
+      **Ariyalur District** 🏛️
+      **Nicknames**: Land of Fossils, Cement City
+      **Tourist Spots**: Gangaikonda Cholapuram, Airavatesvara Temple
+      **Temples**: Kalyanasundareswarar Temple
+      **Famous Items**: Limestone, Cement industries
+      **Famous Food**: Traditional South Indian meals
+      **Best Hotels/Restaurants**: Local vegetarian eateries
+
+  utter_ask_chengalpattu:
+  - text: |
+      **Chengalpattu District** 🌿
+      **Nicknames**: Gateway to Chennai suburbs
+      **Tourist Spots**: Vedanthangal Bird Sanctuary, Crocodile Bank
+      **Temples**: Pallava-era temples
+      **Famous Items**: Agriculture products, Handicrafts
+      **Famous Food**: Idli, Dosa, Chettinad cuisine
+      **Best Hotels/Restaurants**: Local family-run hotels
+
+  utter_ask_cuddalore:
+  - text: |
+      **Cuddalore District** 🌊
+      **Nicknames**: Coastal District
+      **Tourist Spots**: Silver Beach, Pichavaram Mangrove Forest
+      **Temples**: Devanathaswamy Temple
+      **Famous Items**: Salt production, Cashew nuts
+      **Famous Food**: Seafood, Traditional Tamil meals
+      **Best Hotels/Restaurants**: Seafood local restaurants
+
+  utter_ask_dharmapuri:
+  - text: |
+      **Dharmapuri District** ⛰️
+      **Nicknames**: Mango Capital
+      **Tourist Spots**: Hogenakkal Falls, Kaveripattinam
+      **Temples**: Arulmigu Mariamman Temple
+      **Famous Items**: Mangoes, Granite
+      **Famous Food**: Local Tamil snacks and meals
+      **Best Hotels/Restaurants**: Local eateries and family hotels
+
+  utter_ask_karur:
+  - text: |
+      **Karur District** 🧵
+      **Nicknames**: Textile Hub
+      **Tourist Spots**: Pasupathieswarar Temple, Amaravathi Dam
+      **Temples**: Pasupathieswarar Temple
+      **Famous Items**: Home textiles, Handloom products
+      **Famous Food**: Karur Biryani, Traditional meals
+      **Best Hotels/Restaurants**: Local restaurants serving Tamil Nadu cuisine
+
+  utter_ask_krishnagiri:
+  - text: |
+      **Krishnagiri District** 🌳
+      **Nicknames**: Mango Capital of Tamil Nadu
+      **Tourist Spots**: Kelavarapalli Reservoir, Rayakottah Fort
+      **Temples**: Sri Rangaswamy Temple
+      **Famous Items**: Mangoes, Silk
+      **Famous Food**: Traditional South Indian meals
+      **Best Hotels/Restaurants**: Local family restaurants
+
+  utter_ask_mayiladuthurai:
+  - text: |
+      **Mayiladuthurai District** ⛩️
+      **Nicknames**: Temple Town
+      **Tourist Spots**: Mayuranathaswami Temple, Tharangambadi
+      **Temples**: Mayuranathaswami Temple
+      **Famous Items**: Traditional handloom sarees
+      **Famous Food**: South Indian vegetarian dishes
+      **Best Hotels/Restaurants**: Temple town eateries
+
+  utter_ask_namakkal:
+  - text: |
+      **Namakkal District** 🐎
+      **Nicknames**: Egg City, Transport Hub
+      **Tourist Spots**: Namakkal Fort, Anjaneya Temple
+      **Temples**: Namakkal Anjaneya Temple
+      **Famous Items**: Eggs, Lorry transport services
+      **Famous Food**: Local Tamil meals
+      **Best Hotels/Restaurants**: Local vegetarian hotels
+
+  utter_ask_perambalur:
+  - text: |
+      **Perambalur District** 🌾
+      **Nicknames**: Agricultural District
+      **Tourist Spots**: Vettuvaan Rock Temple, Kailasanathar Temple
+      **Temples**: Kailasanathar Temple
+      **Famous Items**: Agricultural produce
+      **Famous Food**: Clean vegetarian meals
+      **Best Hotels/Restaurants**: Family-run vegetarian restaurants
+
+  utter_ask_tenkasi:
+  - text: |
+      **Tenkasi District** 🏞️
+      **Nicknames**: Gateway to Western Ghats
+      **Tourist Spots**: Courtallam Waterfalls, Thenmalar Dam
+      **Temples**: Kasi Viswanathar Temple
+      **Famous Items**: Herbal products
+      **Famous Food**: South Indian vegetarian and non-vegetarian dishes
+      **Best Hotels/Restaurants**: Local eateries around waterfalls
+
+  utter_ask_nilgiris:
+  - text: |
+      **The Nilgiris District** 🌄
+      **Nicknames**: Blue Mountains
+      **Tourist Spots**: Ooty, Coonoor, Botanical Gardens
+      **Temples**: Nilgiri temples and tribal shrines
+      **Famous Items**: Tea, Handicrafts
+      **Famous Food**: Nilgiri cuisine, homemade chocolates
+      **Best Hotels/Restaurants**: Hill stations hotels and resorts
+
+  utter_ask_tiruchirappalli:
+  - text: |
+      **Tiruchirappalli District** 🏰
+      **Nicknames**: Rock Fort City
+      **Tourist Spots**: Rock Fort Temple, Jambukeswarar Temple
+      **Temples**: Jambukeswarar Temple, Sri Ranganathaswamy Temple
+      **Famous Items**: Handloom fabric, Brass works
+      **Famous Food**: South Indian delicacies, Filter coffee
+      **Best Hotels/Restaurants**: Family restaurants, traditional eateries
+
+  utter_ask_tirunelveli:
+  - text: |
+      **Tirunelveli District** 🌴
+      **Nicknames**: Halwa City
+      **Tourist Spots**: Nellaiappar Temple, Courtallam Waterfalls
+      **Temples**: Nellaiappar Temple
+      **Famous Items**: Tirunelveli Halwa, spices
+      **Famous Food**: Halwa, South Indian non-vegetarian dishes
+      **Best Hotels/Restaurants**: Local sweet shops and family restaurants
+
+  utter_ask_tirupathur:
+  - text: |
+      **Tirupathur District** 🌸
+      **Nicknames**: Known for agriculture and textile
+      **Tourist Spots**: Local temples and reservoirs
+      **Temples**: Various local temples
+      **Famous Food**: Traditional Tamil food
+      **Best Hotels/Restaurants**: Local family eateries
+
+  utter_ask_tiruppur:
+  - text: |
+      **Tiruppur District** 🧵
+      **Nicknames**: Cotton City, Knitwear Capital
+      **Tourist Spots**: Local temples and cotton markets
+      **Temples**: Various local temples
+      **Famous Items**: Textile production, Garments
+      **Famous Food**: South Indian meals
+      **Best Hotels/Restaurants**: Budget restaurants and hotels
+
+  utter_ask_tiruvannamalai:
+  - text: |
+      **Tiruvannamalai District** 🕉️
+      **Nicknames**: Spiritual City
+      **Tourist Spots**: Arunachaleswarar Temple, Annamalai Hills
+      **Temples**: Arunachaleswarar Temple
+      **Famous Items**: Spiritual souvenirs
+      **Famous Food**: Tamil vegetarian meals
+      **Best Hotels/Restaurants**: Ashram canteens, local hotels
+
+  utter_ask_vellore:
+  - text: |
+      **Vellore District** 🏥
+      **Nicknames**: Medical Hub, Fort City
+      **Tourist Spots**: Vellore Fort, Christian Medical College
+      **Temples**: Jalakandeswarar Temple
+      **Famous Items**: Leather products, Medical education
+      **Famous Food**: Traditional South Indian cuisine
+      **Best Hotels/Restaurants**: Hotels near medical facilities
+
+  utter_ask_viluppuram:
+  - text: |
+      **Viluppuram District** 🏞️
+      **Nicknames**: Forest and Agriculture district
+      **Tourist Spots**: Auroville, Gingee Fort
+      **Temples**: Various regional temples
+      **Famous Items**: Handicrafts, Agriculture produce
+      **Famous Food**: Local Tamil cuisine
+      **Best Hotels/Restaurants**: Local eateries near tourist sites
+
+  utter_ask_virudhunagar:
+  - text: |
+      **Virudhunagar District** 🌾
+      **Nicknames**: Matchstick and Fireworks Capital
+      **Tourist Spots**: Sivakasi Fireworks factories, local temples
+      **Temples**: Various temples including Srivilliputhur Andal Temple
+      **Famous Items**: Fireworks, Matches, Oil mills
+      **Famous Food**: Local snacks and meals
+      **Best Hotels/Restaurants**: Popular local hotels
+
+  utter_ask_dindigul:
+  - text: |
+      **Dindigul District** 🔒
+      **Nicknames**: Lock City, Educational Hub
+      **Tourist Spots**: Dindigul Fort, Sirumalai Hills
+      **Temples**: Kalahasthi Temple, Abirami Temple
+      **Famous Items**: Dindigul Locks, Biryani
+      **Famous Food**: Dindigul Biryani, Traditional Tamil meals
+      **Best Hotels/Restaurants**: Biryani specialty restaurants
+
+  utter_ask_erode:
+  - text: |
+      **Erode District** 🧵
+      **Nicknames**: Turmeric City, Textile City
+      **Tourist Spots**: Bhavani Sangameswarar Temple, Kodumudi
+      **Temples**: Bhavani Sangameswarar Temple
+      **Famous Items**: Turmeric, Textiles, Handloom products
+      **Famous Food**: Kongu Nadu cuisine, Traditional meals
+      **Best Hotels/Restaurants**: Local vegetarian hotels
+
+  utter_ask_madurai:
+  - text: |
+      **Madurai District** 🛕
+      **Nicknames**: Athens of the East, Temple City
+      **Tourist Spots**: Meenakshi Amman Temple, Thirumalai Nayakkar Palace
+      **Temples**: Meenakshi Amman Temple, Koodal Azhagar Temple
+      **Famous Items**: Handicrafts, Bronze icons, Textiles
+      **Famous Food**: Madurai Jigarthanda, Kari Dosa, Bun Parotta
+      **Best Hotels/Restaurants**: Local restaurants near temple, traditional eateries
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

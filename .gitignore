@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+rasa_env*/
+.env/
+*/__pycache__/
+*.pyc
+
+# Rasa model artifacts
+models/
+*.log
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
